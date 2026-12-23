@@ -1,0 +1,7 @@
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/00_intro_hook.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/01_meme_are_baap_re.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/02_intro_promise.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/03_intro_to_pip.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/04_step1_intro.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/05_speed_folder_nav.mp4'
+file '/data/data/com.termux/files/home/storage/shared/Video./work/segs_draft/06_launch_agy.mp4'
